@@ -8,7 +8,7 @@ Welcome to the talking-with-poodle wiki!
 ![home](./images/7.gum/7.gum_003.png)
 
 # test2
-![home](./images/test/pinomi.jpg)
+![home](./images/test/TaskImage05.jpg)
 
 ![home](./images/6.chocolate/chocolate_001.png)
 ![home](./images/6.chocolate/chocolate_002.png)
