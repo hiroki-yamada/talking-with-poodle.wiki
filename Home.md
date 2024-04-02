@@ -48,3 +48,6 @@ Welcome to the talking-with-poodle wiki!
 ![home](./images/1.flavoring/flavoring_003.png)
 ![home](./images/1.flavoring/flavoring_010.png)
 
+# test6
+商品画像はtest5と同じ  
+![home](./images/test/Flyer02.png)
