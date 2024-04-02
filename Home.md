@@ -50,4 +50,4 @@ Welcome to the talking-with-poodle wiki!
 
 # test6
 商品画像はtest5と同じ  
-![home](./images/test/Flyer02.png)
+![home](./images/test/Flyer03.png)
