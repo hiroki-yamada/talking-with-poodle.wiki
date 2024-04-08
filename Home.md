@@ -27,7 +27,7 @@ Welcome to the talking-with-poodle wiki!
 ![home](./images/test/TaskImage02_180.jpg)
 
 # test4
-![home](./images/test/TaskImage05.jpg)
+![home](./images/test/TaskImage05.png)
 
 
 ![home](./images/2.cup_noodle/cup_noodle_001.png)
