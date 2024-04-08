@@ -1,7 +1,7 @@
 Welcome to the talking-with-poodle wiki!
 
 # test1
-<img src="./images/test/TaskImage02.jpg" width="300">
+<img src="./images/test/TaskImage02.jpg" width="100">
 
 ![home](./images/test/TaskImage02.jpg)
 
