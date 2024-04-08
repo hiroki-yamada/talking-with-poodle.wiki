@@ -4,6 +4,7 @@ Welcome to the talking-with-poodle wiki!
 <img src="./images/test/TaskImage02.jpg" width="100">
 <img src="./images/test/TaskImage02.jpg" width="100">
 <img src="./images/test/TaskImage02.jpg" width="100">
+
 ![home](./images/test/TaskImage02.jpg)
 
 ![home](./images/7.gum/7.gum_001.png)
