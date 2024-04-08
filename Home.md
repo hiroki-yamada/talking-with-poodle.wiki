@@ -2,6 +2,7 @@ Welcome to the talking-with-poodle wiki!
 
 # test1
 <img src="./images/test/TaskImage02.jpg" width="300">
+
 ![home](./images/test/TaskImage02.jpg)
 
 ![home](./images/7.gum/7.gum_001.png)
