@@ -8,7 +8,7 @@ Welcome to the talking-with-poodle wiki!
 ![home](./images/7.gum/7.gum_003.png)
 
 # test2
-![home](./images/test/TaskImage05.jpg)
+![home](./images/test/TaskImage07.jpg)
 
 ![home](./images/6.chocolate/chocolate_001.png)
 ![home](./images/6.chocolate/chocolate_002.png)
@@ -27,7 +27,7 @@ Welcome to the talking-with-poodle wiki!
 ![home](./images/test/TaskImage02_180.jpg)
 
 # test4
-![home](./images/test/Flyer01.png)
+![home](./images/test/TaskImage05.jpg)
 
 
 ![home](./images/2.cup_noodle/cup_noodle_001.png)
